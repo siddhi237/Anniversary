@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Harsh & Ananya ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:'Montserrat',sans-serif;
+background:linear-gradient(135deg,#F5F1EA,#EADBC8,#DCC5B2);
+color:#5C4B3B;
+overflow-x:hidden;
+}
+
+#loader{
+position:fixed;
+inset:0;
+background:#F5F1EA;
+display:flex;
+justify-content:center;
+align-items:center;
+z-index:9999;
+font-family:'Cormorant Garamond',serif;
+font-size:2rem;
+text-align:center;
+animation:hideLoader 1s forwards;
+animation-delay:2.5s;
+}
+
+@keyframes hideLoader{
+to{
+opacity:0;
+visibility:hidden;
+}
+}
+
+.hero{
+min-height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+.hero h1{
+font-family:'Cormorant Garamond',serif;
+font-size:5rem;
+}
+
+.hero p{
+max-width:700px;
+margin-top:20px;
+font-size:1.2rem;
+line-height:1.8;
+}
+
+.section{
+padding:80px 20px;
+}
+
+.card{
+max-width:900px;
+margin:auto;
+background:rgba(255,255,255,.5);
+backdrop-filter:blur(15px);
+padding:40px;
+border-radius:30px;
+box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+.card h2{
+margin-bottom:20px;
+font-family:'Cormorant Garamond',serif;
+font-size:2.5rem;
+text-align:center;
+}
+
+.counter{
+font-size:3rem;
+font-weight:bold;
+text-align:center;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+max-width:1200px;
+margin:auto;
+}
+
+.gallery img{
+width:100%;
+height:350px;
+object-fit:cover;
+border-radius:25px;
+cursor:pointer;
+transition:.4s;
+box-shadow:0 10px 25px rgba(0,0,0,.15);
+}
+
+.gallery img:hover{
+transform:translateY(-10px);
+}
+
+footer{
+padding:50px;
+text-align:center;
+font-size:18px;
+}
+
+.lightbox{
+display:none;
+position:fixed;
+inset:0;
+background:rgba(0,0,0,.9);
+justify-content:center;
+align-items:center;
+z-index:10000;
+}
+
+.lightbox img{
+max-width:90%;
+max-height:90%;
+border-radius:20px;
+}
+
+.btn{
+background:#B89B7A;
+color:white;
+padding:15px 35px;
+border:none;
+border-radius:50px;
+cursor:pointer;
+font-size:18px;
+margin-top:25px;
+}
+
+#letter{
+display:none;
+margin-top:30px;
+line-height:2;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:3rem;
+}
+
+.counter{
+font-size:2rem;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<div id="loader">
+Happy 1 Year Anniversary, Andku ❤️
+</div>
+
+<div class="lightbox" id="lightbox">
+<img id="lightboxImg">
+</div>
+
+<section class="hero">
+
+<h1>Harsh & Ananya</h1>
+
+<p>
+Among all the beautiful things life has given me,
+you'll always be my favorite.
+</p>
+
+<button class="btn" onclick="showLetter()">
+💌 Open My Heart
+</button>
+
+<div id="letter">
+
+<br>
+
+Dear Andku,
+
+<br><br>
+
+One year ago, our journey began with lots of fights, smiles, laughter and cries.
+We fought a thousand times, pissed each other a lot and still found our way back towards each other.
+
+Since then, every smile, every conversation,
+every laugh, every argument and every memory has made my life more beautiful.
+
+Thank you for being my comfort,
+my happiness,
+and the best decision I've ever made.
+
+<br><br>
+
+Happy 1 Year Anniversary ❤️
+
+<br><br>
+
+Forever Yours and only Yours,
+
+<br>
+
+Chutiya ❤️
+
+</div>
+
+</section>
+
+<section class="section">
+
+<div class="card">
+
+<h2>❤️ Days Together ❤️</h2>
+
+<div class="counter" id="daysCounter"></div>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<div class="card">
+
+<h2>🎉 Anniversary Countdown</h2>
+
+<div class="counter" id="countdown"></div>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<div class="card">
+
+<h2>🌷 365 Days, Countless Memories</h2>
+
+<p style="line-height:2;text-align:center;">
+
+365 days of conversations.<br>
+365 days of smiles.<br>
+365 days of laughter.<br>
+365 days of countless arguments.<br>
+365 days of growing together.<br>
+365 days of loving each other.<br><br>
+
+And if I had to do it all over again,
+I would choose you every single time. ❤️
+
+</p>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<div class="card">
+
+<h2>💖 The Best Decision I Ever Made</h2>
+
+<p style="line-height:2;">
+
+✨ Because you walked into my life and made it brighter.<br><br>
+
+✨ Because every moment feels special when I'm with you.<br><br>
+
+✨ Because you support me when I need it most.<br><br>
+
+✨ Because you've become my comfort, my happiness and my favorite person.<br><br>
+
+✨ Because choosing you was the easiest and best decision I've ever made.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<h2 style="text-align:center;font-family:'Cormorant Garamond',serif;font-size:3rem;margin-bottom:40px;">
+📸 Our Memories
+</h2>
+
+<div class="gallery">
+
+<img src="photo1.jpg.jpeg">
+<img src="photo2.jpg.jpeg">
+<img src="photo3.jpg.jpeg">
+
+
+</div>
+
+</section>
+
+<footer>
+
+03 June 2025 — Forever ♾️
+
+<br><br>
+
+Harsh ❤️ Ananya
+
+</footer>
+
+<script>
+
+function showLetter(){
+document.getElementById("letter").style.display="block";
+}
+
+const startDate = new Date("June 3, 2025");
+
+function updateDays(){
+
+const now = new Date();
+
+const diff = now - startDate;
+
+const days = Math.floor(diff/(1000*60*60*24));
+
+document.getElementById("daysCounter").innerHTML =
+days + " Days";
+
+}
+
+updateDays();
+
+function updateCountdown(){
+
+const now = new Date();
+
+let next = new Date(now.getFullYear(),5,3);
+
+if(now > next){
+next = new Date(now.getFullYear()+1,5,3);
+}
+
+const diff = next-now;
+
+const d = Math.floor(diff/(1000*60*60*24));
+
+document.getElementById("countdown").innerHTML =
+d + " Days Left";
+
+}
+
+updateCountdown();
+
+const images = document.querySelectorAll(".gallery img");
+
+const lightbox = document.getElementById("lightbox");
+
+const lightboxImg =
+document.getElementById("lightboxImg");
+
+images.forEach(img=>{
+
+img.addEventListener("click",()=>{
+
+lightbox.style.display="flex";
+
+lightboxImg.src=img.src;
+
+});
+
+});
+
+lightbox.addEventListener("click",()=>{
+
+lightbox.style.display="none";
+
+});
+
+</script>
+
+</body>
+</html>
